@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050b18">
+  <title>MADAR | برای مامان معصومه ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="stars" id="stars"></div>
+
+  <main class="container">
+
+    <!-- صفحه اول -->
+    <section class="page active" id="page1">
+
+      <div class="heart">💙</div>
+
+      <p class="small-title">A SPECIAL GIFT FOR YOU</p>
+
+      <h1>سلام مامان معصومه!</h1>
+      <h2>من پسرت پرهامم ❤️</h2>
+
+      <p class="description">
+        برای روز مادر این سایت رو درست کردم
+        که تا ابد بمونه ❤️
+      </p>
+
+      <button class="main-btn" onclick="goToPage(2)">
+        شروع سورپرایز من ❤️
+      </button>
+
+    </section>
+
+
+    <!-- مرحله دوم: باشگاه -->
+    <section class="page" id="page2">
+
+      <p class="small-title">A SPECIAL MEMORY</p>
+
+      <h1>
+        مرسی مامان که همیشه به من امید دادی برم باشگاه❤️
+      </h1>
+
+      <audio id="gymMusic" preload="auto" loop>
+        <source src="music/gym-song.mp3" type="audio/mpeg">
+      </audio>
+
+      <button class="main-btn" onclick="goToPage(3)">
+        خاطره بعدی ❤️
+      </button>
+
+    </section>
+
+
+    <!-- مرحله سوم: مدرسه -->
+    <section class="page" id="page3">
+
+      <p class="small-title">OUR MEMORIES</p>
+
+      <h1>مرسی که با من همه‌جا اومدی مامان ❤️</h1>
+
+      <h2 class="message">
+        از روز اول، تا دم در مدرسه،
+        تا رفتن و هی‌هی کردن... ❤️
+      </h2>
+
+      <p class="description">
+        هرجا که بودم، همراهی تو رو داشتم.
+      </p>
+
+      <button class="main-btn" onclick="goToPage(4)">
+        آخرین سورپرایز ❤️
+      </button>
+
+    </section>
+
+
+    <!-- مرحله چهارم: پایان -->
+    <section class="page" id="page4">
+
+      <div class="heart final-heart">💙</div>
+
+      <p class="small-title">FOREVER LOVE</p>
+
+      <h1>مرسی مامان ❤️</h1>
+
+      <h2 class="final-message">
+        بابت همه چیز ❤️
+      </h2>
+
+      <p class="description">
+        دوستت دارم مامان معصومه
+        <br>
+        از طرف پسرت، پرهام ❤️
+      </p>
+
+      <audio id="finalMusic" preload="auto">
+        <source src="music/mom-song.mp3" type="audio/mpeg">
+      </audio>
+
+      <button class="exit-btn" onclick="exitSurprise()">
+        خروج
+      </button>
+
+    </section>
+
+  </main>
+
+  <footer>
+    MADE WITH LOVE BY PARHAM ❤️
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
